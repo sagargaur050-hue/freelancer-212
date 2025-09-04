@@ -1,0 +1,41 @@
+
+
+### 2. freelancer.html
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Freelancer Profile</title>
+<style>
+  body { font-family: 'Roboto', sans-serif; background:#f4f4f4; display:flex; justify-content:center; padding:50px; }
+  form { background:white; padding:30px; border-radius:10px; width:400px; box-shadow:0 5px 15px rgba(0,0,0,0.2); }
+  input, textarea, button { width:100%; margin:10px 0; padding:10px; border-radius:5px; border:1px solid #ccc; }
+  button { background:#4caf50; color:white; border:none; cursor:pointer; }
+  button:hover { background:#45a049; }
+</style>
+</head>
+<body>
+  <form id="freelancerForm">
+    <h2>Create Your Profile</h2>
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Skills & Bio" required></textarea>
+    <input type="number" placeholder="Rate per Service (₹100-₹3000)" required min="100" max="3000">
+    <input type="file" accept="image/*">
+    <button type="submit">Create Profile</button>
+  </form>
+  <script>
+    document.getElementById('freelancerForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Profile Created! (You can connect backend later)');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
+```
+
+---
+
